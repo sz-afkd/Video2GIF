@@ -1,0 +1,53 @@
+2026-05-16 01:24:33,180 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-16 01:24:33,180 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-16 01:25:10,449 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-16 01:25:10,450 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-16 01:27:25,626 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-16 01:27:25,626 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-16 01:27:40,663 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-16 01:27:40,663 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-16 01:27:40,740 - core.video_processor - INFO - 获取视频信息成功: 540x960, 30.0fps, 354.1s
+2026-05-16 01:29:17,107 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-16 01:29:17,107 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-16 01:30:11,061 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-16 01:30:11,061 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 22:41:46,744 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-18 22:41:46,785 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 22:42:04,955 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-18 22:42:04,955 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 22:42:05,081 - core.video_processor - INFO - 获取视频信息成功: 540x960, 30.0fps, 354.1s
+2026-05-18 22:55:21,185 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-18 22:55:21,186 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 22:55:32,390 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-18 22:55:32,391 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 22:55:54,998 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-18 22:55:54,998 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 22:55:58,550 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-18 22:55:58,551 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 23:09:50,603 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-18 23:09:50,603 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 23:09:55,674 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-18 23:09:55,675 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-18 23:09:58,073 - core.video_processor - INFO - 获取视频信息成功: 540x960, 30.0fps, 354.1s
+2026-05-18 23:10:03,632 - ui.main_window - INFO - 开始转换: start=56.0, duration=17.0, fps=15, width=640, optimize=False
+2026-05-18 23:10:03,635 - core.gif_generator - INFO - 转换命令: D:\Program Files\ffmpeg\bin\ffmpeg.EXE -i C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频/大白去毛刺.mp4 -ss 56.0 -t 17.0 -vf fps=15,scale=640:-1 -loop 0 -y C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频\大白去毛刺_20260518_231003_628.gif
+2026-05-18 23:10:08,347 - ui.main_window - INFO - 转换成功: C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频\大白去毛刺_20260518_231003_628.gif
+2026-05-25 14:53:42,748 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-25 14:53:42,749 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-25 14:55:17,441 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-25 14:55:17,442 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-25 14:55:19,744 - core.video_processor - INFO - 获取视频信息成功: 540x960, 30.0fps, 354.1s
+2026-05-25 14:55:51,701 - ui.main_window - INFO - 开始转换: start=95.0, duration=8.0, fps=15, width=640, optimize=False, speed=3.0
+2026-05-25 14:55:51,704 - core.gif_generator - INFO - 转换命令: D:\Program Files\ffmpeg\bin\ffmpeg.EXE -i C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频/大白去毛刺.mp4 -ss 95.0 -t 8.0 -vf setpts=0.33*PTS,fps=15,scale=640:-1 -loop 0 -y C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频\大白去毛刺_20260525_145551_697.gif
+2026-05-25 14:56:02,733 - ui.main_window - INFO - 转换成功: C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频\大白去毛刺_20260525_145551_697.gif
+2026-05-25 15:09:54,292 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-25 15:09:54,292 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-25 15:09:59,155 - core.video_processor - INFO - ffmpeg路径: D:\Program Files\ffmpeg\bin\ffmpeg.EXE
+2026-05-25 15:09:59,156 - core.video_processor - INFO - ffprobe路径: D:\Program Files\ffmpeg\bin\ffprobe.exe
+2026-05-25 15:09:59,242 - core.video_processor - INFO - 获取视频信息成功: 540x960, 30.0fps, 354.1s
+2026-05-25 15:10:32,770 - ui.main_window - INFO - 开始转换: start=23.0, duration=13.0, fps=15, width=640, optimize=False, speed=3.0
+2026-05-25 15:10:32,772 - core.gif_generator - INFO - 转换命令: D:\Program Files\ffmpeg\bin\ffmpeg.EXE -i C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频/大白去毛刺.mp4 -ss 7.666666666666667 -t 4.333333333333333 -vf setpts=0.33*PTS,fps=15,scale=640:-1 -loop 0 -y C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频\大白去毛刺_20260525_151032_767.gif
+2026-05-25 15:10:33,860 - ui.main_window - INFO - 转换成功: C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频\大白去毛刺_20260525_151032_767.gif
+2026-05-25 15:10:54,882 - ui.main_window - INFO - 开始转换: start=23.0, duration=13.0, fps=15, width=640, optimize=False, speed=0.5
+2026-05-25 15:10:54,885 - core.gif_generator - INFO - 转换命令: D:\Program Files\ffmpeg\bin\ffmpeg.EXE -i C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频/大白去毛刺.mp4 -ss 46.0 -t 26.0 -vf setpts=2.00*PTS,fps=15,scale=640:-1 -loop 0 -y C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频\大白去毛刺_20260525_151054_879.gif
+2026-05-25 15:10:59,110 - ui.main_window - INFO - 转换成功: C:/Users/Administrator/Desktop/富士康全球机器人科技峰会/视频\大白去毛刺_20260525_151054_879.gif
